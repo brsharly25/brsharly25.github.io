@@ -1,214 +1,384 @@
 # brsharly25.github.io
-"Personal portfolio website showcasing my resume, projects, certifications, and professional experience."
+Bakka Sharly – Professional Portfolio
 
-**Amazon India Sales & Business Performance Dashboard**
+Data Analytics | Business Analytics | Business Intelligence | Information Technology | Business Management
 
-![Power BI](https://img.shields.io/badge/Power_BI-Business_Intelligence-F2C811)
-![Status](https://img.shields.io/badge/Project-Completed-success)
-![Domain](https://img.shields.io/badge/Domain-E--Commerce-blue)
+About Me
 
----
+I am a multidisciplinary fresher with a Bachelor of Computer Applications (BCA) and a Bachelor of Business Administration (BBA), currently pursuing an MBA in Business Analytics.
 
-**PROJECT OVERVIEW**
+My academic background combines information technology, business management, data analytics and business intelligence. Through internships, academic projects, individual projects and professional certifications, I have developed foundational knowledge across technical and business domains.
 
-The Amazon India Sales & Business Performance Dashboard is a comprehensive business intelligence project developed using Microsoft Power BI.
+I am interested in applying technology and data-driven approaches to business challenges, operational efficiency and informed decision-making.
 
-The project focuses on analyzing e-commerce sales, profitability, product performance, order management, payment methods, fulfillment operations, and geographical sales distribution.
+I am open to remote employment, freelance projects, internships and professional collaborations.
 
-The dashboard consists of six analytical report pages designed to transform business data into meaningful visual insights.
+Educational Qualifications
 
----
+Master of Business Administration (MBA) – Business Analytics (Pursuing)
 
-**PROJECT OBJECTIVES**
+Bachelor of Computer Applications (BCA)
 
-- Analyze overall sales and profitability.
-- Monitor key performance indicators (KPIs).
-- Identify monthly sales and profit trends.
-- Evaluate product and category performance.
-- Analyze order returns and cancellations.
-- Examine payment methods and fulfillment operations.
-- Evaluate geographical sales performance.
-- Support data-driven business decision-making.
+Bachelor of Business Administration (BBA)
 
----
+Skills and Areas of Knowledge
 
-**TOOLS AND TECHNOLOGIES**
+Data and Business Analytics
 
-| Tool | Purpose |
-|---|---|
-| Microsoft Power BI Desktop | Dashboard development |
-| Data Analysis | Business performance analysis |
-| Data Visualization | Interactive reporting |
-| Business Intelligence | Performance monitoring |
-| Calculated Measures | KPI calculations |
+Data Analysis
 
----
+Business Analytics
 
-**KEY PERFORMANCE INDICATORS**
+Business Analysis
 
-- Total Sales (INR)
-- Total Profit (INR)
-- Quantity Sold
-- Total Orders
-- Average Order Value (AOV)
-- Profit Margin
-- Return Rate (%)
-- Cancellation Rate (%)
+Business Intelligence
 
----
+Microsoft Excel
 
-**DASHBOARD STRUCTURE**
+Microsoft Power BI
 
-**Page 1: Executive Sales & Profitability Overview**
+Data Visualization
 
-- Overall sales performance
-- Total profitability
-- Order information
-- Quantity sold
-- Average order value
-- Profit margin
+Data Cleaning and Preparation
 
-**Page 2: Monthly Sales & Profit Analysis**
+Dashboard Development
 
-- Monthly sales performance
-- Monthly profit performance
-- Time-based business analysis
+KPI Reporting
 
-**Page 3: Product & Category Performance**
+Sales and Profitability Analysis
 
-- Product-level sales analysis
-- Category-level sales analysis
-- Product profitability
-- Quantity analysis
-- Product and category comparisons
+Business Performance Reporting
 
-**Page 4: Order Status, Returns & Cancellations**
+Information Technology
 
-- Order status analysis
-- Product returns
-- Order cancellations
-- Return rate analysis
-- Cancellation rate analysis
+Python Fundamentals
 
-**Page 5: Payment & Fulfillment Analysis**
+SQL Fundamentals
 
-- Payment method analysis
-- Sales and profitability by payment method
-- Fulfillment method analysis
-- Operational performance monitoring
+Database Management
 
-**Page 6: Geographical Sales Performance**
+HTML
 
-- State-level sales analysis
-- Geographical profitability analysis
-- Regional order performance
-- Geographical business comparisons
+WordPress
 
----
+Salesforce CRM
 
-**DASHBOARD FEATURES**
+Generative Artificial Intelligence
 
-- Interactive business intelligence reporting
-- Sales and profitability visualization
-- KPI-based performance monitoring
-- Product and category analysis
-- Operational performance analysis
-- Geographical sales analysis
-- Multi-page analytical reporting
+Software Testing Fundamentals
 
----
+Blockchain Technology
 
-**BUSINESS APPLICATIONS**
+Git and GitHub
 
-This dashboard demonstrates how business intelligence can support:
+Business Management
 
-- Sales performance monitoring
-- Revenue and profitability assessment
-- Product portfolio evaluation
-- Order management
-- Customer return analysis
-- Payment method evaluation
-- Fulfillment performance monitoring
-- Regional business performance analysis
+Business Administration
 
----
+Business Process Management
 
-**DASHBOARD PREVIEW**
+Market Research
 
-Original dashboard screenshots will be added here.
+Digital Marketing
 
----
+Human Resource Management
 
-**REPOSITORY CONTENTS**
+Recruitment
 
-- Power BI Dashboard (.pbix)
-- Project Documentation (README.md)
+Project Management
 
----
+Content Writing
 
-**HOW TO USE**
+Search Engine Optimization
 
-1. Download the Power BI project file from this repository.
-2. Install Microsoft Power BI Desktop.
-3. Open the downloaded PBIX file.
-4. Navigate through the six dashboard pages.
-5. Explore the available visualizations and business metrics.
+Business Communication
 
----
+Business Documentation
 
-**SKILLS DEMONSTRATED**
+Individual Portfolio Projects
 
-- Microsoft Power BI
-- Data Analysis
-- Business Analysis
-- Business Intelligence
-- Data Visualization
-- KPI Reporting
-- Sales Analytics
-- Profitability Analysis
-- E-Commerce Analytics
-- Product Performance Analysis
-- Operational Analysis
-- Geographical Analysis
-- Business Reporting
-- Analytical Thinking
+1. Amazon India Sales and Profitability Dashboard
 
----
+Domain: Data Analytics, Business Analytics and Business Intelligence
 
-**LEARNING OUTCOMES**
+Tools: Microsoft Power BI
 
-Through this project, I gained practical exposure to:
+A business intelligence dashboard designed to analyze e-commerce sales, profitability and business performance.
 
-- Business intelligence dashboard development.
-- E-commerce data analysis.
-- Business performance monitoring.
-- Interactive data visualization.
-- Sales and profitability reporting.
-- Interpretation of business performance indicators.
-- Data-driven decision-making.
+Key areas:
 
----
+Sales performance analysis
 
-**PROJECT STATUS**
+Profitability analysis
 
-Completed
+Product category analysis
 
----
+Regional performance analysis
 
-**AUTHOR**
+Business KPI visualization
 
-**Bakka Sharly**
+Interactive dashboard reporting
 
-Data & Business Analytics Fresher
+Repository: View Project
 
-- Bachelor of Computer Applications (BCA)
-- Bachelor of Business Administration (BBA)
-- MBA in Business Analytics (Pursuing)
+2. Supermart Grocery Sales and Operations Dashboard
 
-GitHub: https://github.com/brsharly25
+Domain: Retail Analytics and Business Intelligence
 
----
+Tools: Microsoft Power BI
 
-**DISCLAIMER**
+A retail analytics project focused on understanding grocery sales, profitability and operational performance.
 
-This project is intended for educational, analytical, and professional portfolio purposes. It does not imply official affiliation with or endorsement by Amazon.
+Key areas:
+
+Retail sales analysis
+
+Product and category performance
+
+Regional sales analysis
+
+Profitability reporting
+
+Business performance visualization
+
+Interactive dashboard development
+
+3. Generative AI Code Evaluation and Benchmarking System
+
+Domain: Artificial Intelligence, Data Analytics and Software Testing
+
+A project focused on evaluating AI-generated code through structured test cases, performance benchmarking and analytical reporting.
+
+Key areas:
+
+Automated code evaluation
+
+Test case validation
+
+AI-generated code assessment
+
+Error and failure analysis
+
+Performance benchmarking
+
+Analytical dashboard reporting
+
+Repository: View Project
+
+Academic Projects
+
+BCA Major Project – Blockchain-Based Real-World Asset Tokenization
+
+Domain: Blockchain Technology and Decentralized Finance
+
+An academic research project exploring blockchain-based tokenization of real-world assets and its potential applications in digital ownership and financial accessibility.
+
+Key research areas:
+
+Blockchain technology
+
+Real-world asset tokenization
+
+Smart contracts
+
+Decentralized finance
+
+Fractional ownership
+
+Global financial inclusion
+
+Repository: View Project
+
+Professional Experience – Internships
+
+My professional experience consists of internships and practical learning assignments.
+
+Business Analyst Intern – Sapphire IQ
+
+Business analysis
+
+Power BI dashboard development
+
+Business intelligence reporting
+
+Sales and profitability analysis
+
+Business performance visualization
+
+HR and Digital Marketing Internship – GAOTek Inc.
+
+Human resource management
+
+Recruitment support
+
+Team coordination
+
+Digital marketing
+
+Professional communication
+
+Content Writing Internship – InAmigos Foundation
+
+Content writing
+
+Content development
+
+Organizational communication
+
+Salesforce CRM Internship – Swhizz Technologies
+
+Salesforce CRM fundamentals
+
+Customer relationship management
+
+Digital business support
+
+Professional Certifications
+
+Certification
+
+Provider
+
+Year
+
+Agile Project Management
+
+Google
+
+2025
+
+Business Analysis & Process Management
+
+Coursera
+
+2025
+
+Build a Full Website using WordPress
+
+Coursera
+
+2025
+
+Python for Data Analysis: Pandas & NumPy
+
+Coursera
+
+2025
+
+Generative AI for Data Science
+
+Microsoft
+
+2025
+
+Tools and Technologies
+
+Microsoft Excel
+
+Microsoft Power BI
+
+Microsoft Word
+
+Microsoft PowerPoint
+
+Python
+
+SQL
+
+HTML
+
+WordPress
+
+Salesforce CRM
+
+GitHub
+
+Generative AI Tools
+
+Freelance Services and Interests
+
+Data and Analytics Services
+
+Data entry and organization
+
+Excel spreadsheet formatting
+
+Data cleaning and preparation
+
+Data visualization
+
+Power BI reporting
+
+Business dashboard development
+
+Business Support Services
+
+Market research
+
+Business documentation
+
+Business presentations
+
+Internet research
+
+Content writing
+
+Administrative support
+
+Information Technology Services
+
+Basic WordPress website support
+
+File conversion
+
+Technical documentation
+
+Basic software testing
+
+CRM data management
+
+Career Interests
+
+Data Analyst
+
+Business Analyst
+
+Business Intelligence Analyst
+
+Product Analyst
+
+Associate Product Manager
+
+Power BI Developer
+
+Revenue Operations Analyst
+
+Salesforce Business Analyst
+
+Business Operations Analyst
+
+Technology and Business Consulting
+
+Professional Availability
+
+Open to remote opportunities
+
+Open to full-time and contract employment
+
+Open to freelance projects
+
+Open to professional collaborations
+
+Committed to continuous learning and skill development
+
+Connect With Me
+
+GitHub: brsharly25
+
+Personal Portfolio: Portfolio Repository
+
+Professional Objective
+
+To build a multidisciplinary career combining information technology, business management, data analytics and business intelligence while contributing to meaningful business solutions through continuous learning and practical application.
+
+Thank you for visiting my professional portfolio.
